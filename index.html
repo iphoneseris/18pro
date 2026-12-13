@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US Rewards Portal — $1,000 Towards iPhone 18 Pro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #141414;
+      color: #ffffff;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.6; }
+    }
+    .live-dot {
+      animation: pulseDot 1.6s infinite;
+    }
+
+    .iphone-slider {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: #0b0b0b;
+    }
+    .iphone-slides {
+      display: flex;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .iphone-slide {
+      min-width: 100%;
+      aspect-ratio: 16 / 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-[#E50914] selection:text-white">
+
+  <!-- Top Live Urgency Bar -->
+  <div class="w-full bg-[#1c1a1a] border-b border-white/10 py-2.5 px-4 text-center text-xs sm:text-sm font-medium">
+    <span class="inline-flex items-center justify-center flex-wrap gap-1.5">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 live-dot"></span>
+      <span class="text-neutral-200">US Rewards Program • Limited Daily Allocation:</span>
+      <strong class="text-white font-bold">11 Spots Remaining in the US Today</strong>
+    </span>
+  </div>
+
+  <!-- Main Container -->
+  <main class="max-w-lg w-full mx-auto px-4 py-6 sm:py-10 space-y-6">
+
+    <!-- Brand & Rating Header -->
+    <div class="flex items-start justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-lg bg-[#E50914] flex items-center justify-center font-extrabold text-sm text-white shrink-0">
+          US
+        </div>
+        <div>
+          <div class="text-sm font-bold leading-tight text-white">US Rewards Portal</div>
+          <div class="text-xs text-neutral-400">Official US Survey</div>
+        </div>
+      </div>
+
+      <div class="text-right">
+        <div class="text-xs sm:text-sm font-bold text-white">
+          <span class="text-amber-400">★★★★★</span> 4.9/5
+        </div>
+        <div class="text-[11px] text-neutral-400">based on 2,433+ US participants</div>
+      </div>
+    </div>
+
+    <!-- Hero Headline -->
+    <section class="text-center space-y-3">
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug">
+        Answer 3 Quick Questions to See If You Qualify to <span class="text-[#E50914]">Get $1,000 Towards iPhone 18 Pro!</span>
+      </h1>
+      <p class="text-neutral-400 text-xs sm:text-sm leading-relaxed">
+        Complete our brief 30-second viewer survey below to check US availability and continue to email submission.
+      </p>
+    </section>
+
+    <!-- Image / Product Showcase Carousel -->
+    <section class="iphone-slider shadow-2xl">
+      <div id="iphone-slides" class="iphone-slides">
+        <!-- Slide 1 -->
+        <div class="iphone-slide bg-gradient-to-br from-[#0f172a] via-[#111827] to-[#3b070a]">
+          <div class="text-center space-y-2">
+            <span class="inline-block px-2.5 py-0.5 rounded bg-[#E50914] text-[10px] font-bold uppercase tracking-wider">
+              US Reward Offer
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold">$1,000 Towards iPhone 18 Pro</h2>
+            <p class="text-neutral-300 text-xs sm:text-sm max-w-xs mx-auto">
+              Available for US participants • Quick email entry on next step
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="iphone-slide bg-gradient-to-br from-[#18181b] via-[#121212] to-[#1e1b4b]">
+          <div class="text-center space-y-2">
+            <span class="inline-block px-2.5 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[10px] font-bold uppercase tracking-wider">
+              Pro Performance
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold">iPhone 18 Pro Series</h2>
+            <p class="text-neutral-300 text-xs sm:text-sm max-w-xs mx-auto">
+              256GB / 512GB / 1TB • All devices supported
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="iphone-slide bg-gradient-to-br from-[#1f0708] via-[#141414] to-[#191919]">
+          <div class="text-center space-y-2">
+            <span class="inline-block px-2.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold uppercase tracking-wider">
+              Fast Check
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold">3 Quick Questions</h2>
+            <p class="text-neutral-300 text-xs sm:text-sm max-w-xs mx-auto">
+              Takes under 30 seconds before proceeding to the official form.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Prev / Next Buttons -->
+      <button
+        type="button"
+        id="prev-btn"
+        aria-label="Previous slide"
+        class="absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/60 hover:bg-black/85 border border-white/15 flex items-center justify-center text-white text-lg transition"
+      >
+        ‹
+      </button>
+      <button
+        type="button"
+        id="next-btn"
+        aria-label="Next slide"
+        class="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/60 hover:bg-black/85 border border-white/15 flex items-center justify-center text-white text-lg transition"
+      >
+        ›
+      </button>
+
+      <!-- Pagination Dots -->
+      <div id="slider-dots" class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5">
+        <button type="button" class="dot w-2 h-2 rounded-full bg-[#E50914]" data-index="0" aria-label="Slide 1"></button>
+        <button type="button" class="dot w-2 h-2 rounded-full bg-white/35" data-index="1" aria-label="Slide 2"></button>
+        <button type="button" class="dot w-2 h-2 rounded-full bg-white/35" data-index="2" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- 3-Question Survey Card -->
+    <section class="bg-[#1c1c1c] border border-white/10 rounded-2xl p-5 shadow-xl">
+      <div class="flex items-center justify-between text-xs text-neutral-400 mb-2">
+        <span id="step-label">Question 1 of 3</span>
+        <span id="progress-percent">33%</span>
+      </div>
+      <div class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden mb-5">
+        <div id="progress-bar" class="h-full bg-[#E50914] transition-all duration-300" style="width: 33.33%;"></div>
+      </div>
+
+      <div id="quiz-container">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- RECENT US PARTICIPANTS Card -->
+    <section class="bg-[#1c1c1c] border border-white/10 rounded-2xl p-5 shadow-xl">
+      <!-- Header Row -->
+      <div class="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
+        <div class="text-xs font-bold uppercase tracking-wider text-neutral-300 leading-snug">
+          RECENT US<br />PARTICIPANTS
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-xl px-3 py-1.5 text-[11px] text-neutral-300 leading-tight">
+          <strong id="claimed-count" class="text-white font-bold">159</strong> claimed<br />today
+        </div>
+
+        <div class="flex items-center gap-1.5 text-xs font-semibold text-emerald-400 leading-tight">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 live-dot shrink-0"></span>
+          <span>Live<br />Feed</span>
+        </div>
+      </div>
+
+      <!-- Participants List -->
+      <div id="participants-list" class="divide-y divide-white/5 mt-1">
+        <!-- Item 1 -->
+        <div class="py-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-xs font-bold text-neutral-200 shrink-0">
+              DW
+            </div>
+            <div>
+              <div class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span>David W.</span>
+                <span class="text-[11px] font-medium text-emerald-400">✓ Verified</span>
+              </div>
+              <div class="text-xs text-neutral-400">Phoenix, AZ • $1,000 Towards iPhone 18 Pro</div>
+            </div>
+          </div>
+          <span class="text-xs text-neutral-400 shrink-0">Just now</span>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="py-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#E50914]/25 flex items-center justify-center text-xs font-bold text-[#ff5a63] shrink-0">
+              SM
+            </div>
+            <div>
+              <div class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span>Sarah M.</span>
+                <span class="text-[11px] font-medium text-emerald-400">✓ Verified</span>
+              </div>
+              <div class="text-xs text-neutral-400">Austin, TX • $1,000 Towards iPhone 18 Pro</div>
+            </div>
+          </div>
+          <span class="text-xs text-neutral-400 shrink-0">3 mins ago</span>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="py-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-xs font-bold text-neutral-200 shrink-0">
+              JR
+            </div>
+            <div>
+              <div class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span>James R.</span>
+                <span class="text-[11px] font-medium text-emerald-400">✓ Verified</span>
+              </div>
+              <div class="text-xs text-neutral-400">Miami, FL • $1,000 Towards iPhone 18 Pro</div>
+            </div>
+          </div>
+          <span class="text-xs text-neutral-400 shrink-0">7 mins ago</span>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="pt-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#E50914]/25 flex items-center justify-center text-xs font-bold text-[#ff5a63] shrink-0">
+              EK
+            </div>
+            <div>
+              <div class="text-sm font-bold text-white flex items-center gap-1.5">
+                <span>Emily K.</span>
+                <span class="text-[11px] font-medium text-emerald-400">✓ Verified</span>
+              </div>
+              <div class="text-xs text-neutral-400">Chicago, IL • $1,000 Towards iPhone 18 Pro</div>
+            </div>
+          </div>
+          <span class="text-xs text-neutral-400 shrink-0">12 mins ago</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-6 px-4 text-center text-xs text-neutral-400 space-y-2.5 max-w-lg mx-auto w-full">
+    <div class="flex items-center justify-center gap-3 underline underline-offset-2">
+      <a href="#privacy" class="hover:text-white">Privacy Policy</a>
+      <span>•</span>
+      <a href="#terms" class="hover:text-white">Terms & Conditions</a>
+      <span>•</span>
+      <a href="#disclaimer" class="hover:text-white">Disclaimer</a>
+    </div>
+    <p class="text-[11px] text-neutral-500 leading-relaxed">
+      This website is an independent promotional rewards portal and is not affiliated with, sponsored, or endorsed by Apple Inc.
+    </p>
+  </footer>
+
+  <script>
+    const OFFER_URL = "https://www.af9m8trk.com/Z7A11FWB/UQ711VGP/";
+
+    // Carousel Logic
+    const slidesEl = document.getElementById('iphone-slides');
+    const dots = document.querySelectorAll('#slider-dots .dot');
+    const totalSlides = dots.length;
+    let currentSlide = 0;
+
+    function goToSlide(index) {
+      currentSlide = (index + totalSlides) % totalSlides;
+      slidesEl.style.transform = `translateX(-${currentSlide * 100}%)`;
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('bg-[#E50914]', i === currentSlide);
+        dot.classList.toggle('bg-white/35', i !== currentSlide);
+      });
+    }
+
+    document.getElementById('prev-btn').addEventListener('click', () => goToSlide(currentSlide - 1));
+    document.getElementById('next-btn').addEventListener('click', () => goToSlide(currentSlide + 1));
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => goToSlide(Number(dot.dataset.index)));
+    });
+
+    // 3-Question Survey Logic
+    const questions = [
+      {
+        q: "1. Do you currently reside in the United States?",
+        options: ["Yes, I live in the US", "No, outside the US"]
+      },
+      {
+        q: "2. Which iPhone 18 Pro storage option do you prefer?",
+        options: ["256GB", "512GB", "1TB"]
+      },
+      {
+        q: "3. Ready to enter your email on the next step to check availability?",
+        options: ["Yes, continue to email entry", "Maybe later"]
+      }
+    ];
+
+    let step = 0;
+    const answers = [];
+    const quizContainer = document.getElementById('quiz-container');
+    const stepLabel = document.getElementById('step-label');
+    const progressPercent = document.getElementById('progress-percent');
+    const progressBar = document.getElementById('progress-bar');
+
+    function renderQuestion() {
+      if (step < questions.length) {
+        const item = questions[step];
+        const pct = Math.round(((step + 1) / questions.length) * 100);
+        stepLabel.textContent = `Question ${step + 1} of ${questions.length}`;
+        progressPercent.textContent = `${pct}%`;
+        progressBar.style.width = `${pct}%`;
+
+        quizContainer.innerHTML = `
+          <h3 class="text-base sm:text-lg font-bold mb-4 leading-snug">${item.q}</h3>
+          <div class="space-y-2.5">
+            ${item.options.map(opt => `
+              <button
+                type="button"
+                onclick="selectOption('${opt.replace(/'/g, "\\'")}')"
+                class="w-full py-3.5 px-4 rounded-xl bg-white/[0.03] hover:bg-[#E50914] border border-white/10 hover:border-[#E50914] font-medium text-sm text-left flex items-center justify-between transition cursor-pointer"
+              >
+                <span>${opt}</span>
+                <span class="text-neutral-400">→</span>
+              </button>
+            `).join('')}
+          </div>
+        `;
+      } else {
+        stepLabel.textContent = "Qualification Complete";
+        progressPercent.textContent = "100%";
+        progressBar.style.width = "100%";
+
+        quizContainer.innerHTML = `
+          <div class="text-center space-y-3 py-2">
+            <div class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-emerald-500/20 text-emerald-400 text-lg font-bold">
+              ✓
+            </div>
+            <h3 class="text-lg sm:text-xl font-extrabold">Your Spot Is Ready!</h3>
+            <p class="text-xs sm:text-sm text-neutral-300">
+              Selected option: <strong class="text-white">iPhone 18 Pro (${answers[1]})</strong>. Continue to the next page and submit your email to complete your entry.
+            </p>
+            <div class="pt-2 space-y-2">
+              <a
+                href="${OFFER_URL}"
+                rel="nofollow noopener noreferrer"
+                class="block w-full py-3.5 px-5 rounded-xl bg-[#E50914] hover:bg-[#c40812] font-bold text-sm text-white transition"
+              >
+                Continue to Email Entry →
+              </a>
+              <button
+                type="button"
+                onclick="resetQuiz()"
+                class="text-xs text-neutral-400 hover:text-white underline cursor-pointer"
+              >
+                Restart Survey
+              </button>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    window.selectOption = function(option) {
+      answers[step] = option;
+      step++;
+      renderQuestion();
+    };
+
+    window.resetQuiz = function() {
+      step = 0;
+      answers.length = 0;
+      renderQuestion();
+    };
+
+    renderQuestion();
+  </script>
+</body>
+</html>
