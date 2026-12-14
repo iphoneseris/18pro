@@ -265,18 +265,29 @@
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-white/10 py-6 px-4 text-center text-xs text-neutral-400 space-y-2.5 max-w-lg mx-auto w-full">
-    <div class="flex items-center justify-center gap-3 underline underline-offset-2">
-      <a href="#privacy" class="hover:text-white">Privacy Policy</a>
-      <span>•</span>
-      <a href="#terms" class="hover:text-white">Terms & Conditions</a>
-      <span>•</span>
-      <a href="#disclaimer" class="hover:text-white">Disclaimer</a>
+  <footer class="border-t border-[#262626] py-5 px-4 text-center text-[11px] text-gray-500">
+    <div class="max-w-lg mx-auto space-y-2">
+      <div class="space-x-3">
+        <button type="button" onclick="openPolicyModal('privacy')" class="hover:text-gray-300 underline cursor-pointer">Privacy Policy</button>
+        <span>&bull;</span>
+        <button type="button" onclick="openPolicyModal('terms')" class="hover:text-gray-300 underline cursor-pointer">Terms &amp; Conditions</button>
+        <span>&bull;</span>
+        <button type="button" onclick="openPolicyModal('disclaimer')" class="hover:text-gray-300 underline cursor-pointer">Disclaimer</button>
+      </div>
+      <p>This website is an independent promotional rewards portal and is not affiliated with, sponsored, or endorsed by Netflix, Inc.</p>
     </div>
-    <p class="text-[11px] text-neutral-500 leading-relaxed">
-      This website is an independent promotional rewards portal and is not affiliated with, sponsored, or endorsed by Apple Inc.
-    </p>
   </footer>
+
+  <!-- Policy Modal -->
+  <div id="policy-modal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50">
+    <div class="bg-[#1c1c1c] border border-white/10 max-w-md w-full rounded-2xl p-5 text-left shadow-2xl">
+      <div class="flex justify-between items-center mb-3">
+        <h3 id="modal-heading" class="text-base font-bold text-white">Policy</h3>
+        <button type="button" onclick="closePolicyModal()" class="text-gray-400 hover:text-white text-lg font-bold cursor-pointer">&times;</button>
+      </div>
+      <div id="modal-content" class="text-xs text-gray-300 space-y-2 leading-relaxed"></div>
+    </div>
+  </div>
 
   <script>
     const OFFER_URL = "https://www.af9m8trk.com/Z7A11FWB/UQ711VGP/";
@@ -396,6 +407,57 @@
     };
 
     renderQuestion();
+
+    // Policy Modal Logic
+    const policyData = {
+      privacy: {
+        title: "Privacy Policy",
+        content: `
+          <p>We respect your privacy and are committed to protecting any personal information you share while participating in our promotional survey.</p>
+          <p>Information collected during this survey is used solely to determine eligibility and connect you with relevant reward offers. We do not sell your personal data to unauthorized third parties.</p>
+        `
+      },
+      terms: {
+        title: "Terms & Conditions",
+        content: `
+          <p>Participation in the US Rewards Portal survey is open to legal residents of the United States aged 18 years or older.</p>
+          <p>Completion of the survey questions and subsequent sponsor requirements on the next step is required to qualify for the promotional reward. Limit one entry per household.</p>
+        `
+      },
+      disclaimer: {
+        title: "Disclaimer",
+        content: `
+          <p>This website operates as an independent promotional rewards portal and is not affiliated with, endorsed, or sponsored by Apple Inc., Netflix, Inc., or any other brand mentioned.</p>
+          <p>All trademarks and product names are the property of their respective owners.</p>
+        `
+      }
+    };
+
+    window.openPolicyModal = function(type) {
+      const modal = document.getElementById('policy-modal');
+      const heading = document.getElementById('modal-heading');
+      const content = document.getElementById('modal-content');
+      const data = policyData[type];
+
+      if (data) {
+        heading.textContent = data.title;
+        content.innerHTML = data.content;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+    };
+
+    window.closePolicyModal = function() {
+      const modal = document.getElementById('policy-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    document.getElementById('policy-modal').addEventListener('click', function(e) {
+      if (e.target === this) {
+        closePolicyModal();
+      }
+    });
   </script>
 </body>
 </html>
